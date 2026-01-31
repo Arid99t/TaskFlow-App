@@ -1,0 +1,200 @@
+[
+{
+  "directory": "E:/App/1/out/build/x64-Debug",
+  "command": "\"D:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.43.34808\\bin\\Hostx64\\x64\\cl.exe\"  /nologo /TP -IE:\\App\\1\\out\\build\\x64-Debug\\_deps\\imgui-src -IE:\\App\\1\\out\\build\\x64-Debug\\_deps\\imgui-src\\backends -IE:\\App\\1\\out\\build\\x64-Debug\\_deps\\glfw-src\\include /DWIN32 /D_WINDOWS /EHsc /Zi /Ob0 /Od /RTC1 -std:c++17 -MDd /FoCMakeFiles\\imgui_lib.dir\\_deps\\imgui-src\\imgui.cpp.obj /FdCMakeFiles\\imgui_lib.dir\\imgui_lib.pdb /FS -c E:\\App\\1\\out\\build\\x64-Debug\\_deps\\imgui-src\\imgui.cpp",
+  "file": "E:\\App\\1\\out\\build\\x64-Debug\\_deps\\imgui-src\\imgui.cpp",
+  "output": "CMakeFiles\\imgui_lib.dir\\_deps\\imgui-src\\imgui.cpp.obj"
+},
+{
+  "directory": "E:/App/1/out/build/x64-Debug",
+  "command": "\"D:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.43.34808\\bin\\Hostx64\\x64\\cl.exe\"  /nologo /TP -IE:\\App\\1\\out\\build\\x64-Debug\\_deps\\imgui-src -IE:\\App\\1\\out\\build\\x64-Debug\\_deps\\imgui-src\\backends -IE:\\App\\1\\out\\build\\x64-Debug\\_deps\\glfw-src\\include /DWIN32 /D_WINDOWS /EHsc /Zi /Ob0 /Od /RTC1 -std:c++17 -MDd /FoCMakeFiles\\imgui_lib.dir\\_deps\\imgui-src\\imgui_demo.cpp.obj /FdCMakeFiles\\imgui_lib.dir\\imgui_lib.pdb /FS -c E:\\App\\1\\out\\build\\x64-Debug\\_deps\\imgui-src\\imgui_demo.cpp",
+  "file": "E:\\App\\1\\out\\build\\x64-Debug\\_deps\\imgui-src\\imgui_demo.cpp",
+  "output": "CMakeFiles\\imgui_lib.dir\\_deps\\imgui-src\\imgui_demo.cpp.obj"
+},
+{
+  "directory": "E:/App/1/out/build/x64-Debug",
+  "command": "\"D:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.43.34808\\bin\\Hostx64\\x64\\cl.exe\"  /nologo /TP -IE:\\App\\1\\out\\build\\x64-Debug\\_deps\\imgui-src -IE:\\App\\1\\out\\build\\x64-Debug\\_deps\\imgui-src\\backends -IE:\\App\\1\\out\\build\\x64-Debug\\_deps\\glfw-src\\include /DWIN32 /D_WINDOWS /EHsc /Zi /Ob0 /Od /RTC1 -std:c++17 -MDd /FoCMakeFiles\\imgui_lib.dir\\_deps\\imgui-src\\imgui_draw.cpp.obj /FdCMakeFiles\\imgui_lib.dir\\imgui_lib.pdb /FS -c E:\\App\\1\\out\\build\\x64-Debug\\_deps\\imgui-src\\imgui_draw.cpp",
+  "file": "E:\\App\\1\\out\\build\\x64-Debug\\_deps\\imgui-src\\imgui_draw.cpp",
+  "output": "CMakeFiles\\imgui_lib.dir\\_deps\\imgui-src\\imgui_draw.cpp.obj"
+},
+{
+  "directory": "E:/App/1/out/build/x64-Debug",
+  "command": "\"D:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.43.34808\\bin\\Hostx64\\x64\\cl.exe\"  /nologo /TP -IE:\\App\\1\\out\\build\\x64-Debug\\_deps\\imgui-src -IE:\\App\\1\\out\\build\\x64-Debug\\_deps\\imgui-src\\backends -IE:\\App\\1\\out\\build\\x64-Debug\\_deps\\glfw-src\\include /DWIN32 /D_WINDOWS /EHsc /Zi /Ob0 /Od /RTC1 -std:c++17 -MDd /FoCMakeFiles\\imgui_lib.dir\\_deps\\imgui-src\\imgui_tables.cpp.obj /FdCMakeFiles\\imgui_lib.dir\\imgui_lib.pdb /FS -c E:\\App\\1\\out\\build\\x64-Debug\\_deps\\imgui-src\\imgui_tables.cpp",
+  "file": "E:\\App\\1\\out\\build\\x64-Debug\\_deps\\imgui-src\\imgui_tables.cpp",
+  "output": "CMakeFiles\\imgui_lib.dir\\_deps\\imgui-src\\imgui_tables.cpp.obj"
+},
+{
+  "directory": "E:/App/1/out/build/x64-Debug",
+  "command": "\"D:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.43.34808\\bin\\Hostx64\\x64\\cl.exe\"  /nologo /TP -IE:\\App\\1\\out\\build\\x64-Debug\\_deps\\imgui-src -IE:\\App\\1\\out\\build\\x64-Debug\\_deps\\imgui-src\\backends -IE:\\App\\1\\out\\build\\x64-Debug\\_deps\\glfw-src\\include /DWIN32 /D_WINDOWS /EHsc /Zi /Ob0 /Od /RTC1 -std:c++17 -MDd /FoCMakeFiles\\imgui_lib.dir\\_deps\\imgui-src\\imgui_widgets.cpp.obj /FdCMakeFiles\\imgui_lib.dir\\imgui_lib.pdb /FS -c E:\\App\\1\\out\\build\\x64-Debug\\_deps\\imgui-src\\imgui_widgets.cpp",
+  "file": "E:\\App\\1\\out\\build\\x64-Debug\\_deps\\imgui-src\\imgui_widgets.cpp",
+  "output": "CMakeFiles\\imgui_lib.dir\\_deps\\imgui-src\\imgui_widgets.cpp.obj"
+},
+{
+  "directory": "E:/App/1/out/build/x64-Debug",
+  "command": "\"D:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.43.34808\\bin\\Hostx64\\x64\\cl.exe\"  /nologo /TP -IE:\\App\\1\\out\\build\\x64-Debug\\_deps\\imgui-src -IE:\\App\\1\\out\\build\\x64-Debug\\_deps\\imgui-src\\backends -IE:\\App\\1\\out\\build\\x64-Debug\\_deps\\glfw-src\\include /DWIN32 /D_WINDOWS /EHsc /Zi /Ob0 /Od /RTC1 -std:c++17 -MDd /FoCMakeFiles\\imgui_lib.dir\\_deps\\imgui-src\\backends\\imgui_impl_glfw.cpp.obj /FdCMakeFiles\\imgui_lib.dir\\imgui_lib.pdb /FS -c E:\\App\\1\\out\\build\\x64-Debug\\_deps\\imgui-src\\backends\\imgui_impl_glfw.cpp",
+  "file": "E:\\App\\1\\out\\build\\x64-Debug\\_deps\\imgui-src\\backends\\imgui_impl_glfw.cpp",
+  "output": "CMakeFiles\\imgui_lib.dir\\_deps\\imgui-src\\backends\\imgui_impl_glfw.cpp.obj"
+},
+{
+  "directory": "E:/App/1/out/build/x64-Debug",
+  "command": "\"D:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.43.34808\\bin\\Hostx64\\x64\\cl.exe\"  /nologo /TP -IE:\\App\\1\\out\\build\\x64-Debug\\_deps\\imgui-src -IE:\\App\\1\\out\\build\\x64-Debug\\_deps\\imgui-src\\backends -IE:\\App\\1\\out\\build\\x64-Debug\\_deps\\glfw-src\\include /DWIN32 /D_WINDOWS /EHsc /Zi /Ob0 /Od /RTC1 -std:c++17 -MDd /FoCMakeFiles\\imgui_lib.dir\\_deps\\imgui-src\\backends\\imgui_impl_opengl3.cpp.obj /FdCMakeFiles\\imgui_lib.dir\\imgui_lib.pdb /FS -c E:\\App\\1\\out\\build\\x64-Debug\\_deps\\imgui-src\\backends\\imgui_impl_opengl3.cpp",
+  "file": "E:\\App\\1\\out\\build\\x64-Debug\\_deps\\imgui-src\\backends\\imgui_impl_opengl3.cpp",
+  "output": "CMakeFiles\\imgui_lib.dir\\_deps\\imgui-src\\backends\\imgui_impl_opengl3.cpp.obj"
+},
+{
+  "directory": "E:/App/1/out/build/x64-Debug",
+  "command": "\"D:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.43.34808\\bin\\Hostx64\\x64\\cl.exe\"  /nologo /TP -IE:\\App\\1\\src -IE:\\App\\1\\out\\build\\x64-Debug\\_deps\\imgui-src -IE:\\App\\1\\out\\build\\x64-Debug\\_deps\\imgui-src\\backends -IE:\\App\\1\\out\\build\\x64-Debug\\_deps\\glfw-src\\include -IE:\\App\\1\\out\\build\\x64-Debug\\_deps\\json-src\\include /DWIN32 /D_WINDOWS /EHsc /Zi /Ob0 /Od /RTC1 -std:c++17 -MDd /FoCMakeFiles\\TaskFlow.dir\\src\\main.cpp.obj /FdCMakeFiles\\TaskFlow.dir\\ /FS -c E:\\App\\1\\src\\main.cpp",
+  "file": "E:\\App\\1\\src\\main.cpp",
+  "output": "CMakeFiles\\TaskFlow.dir\\src\\main.cpp.obj"
+},
+{
+  "directory": "E:/App/1/out/build/x64-Debug",
+  "command": "\"D:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.43.34808\\bin\\Hostx64\\x64\\cl.exe\"  /nologo /TP -IE:\\App\\1\\src -IE:\\App\\1\\out\\build\\x64-Debug\\_deps\\imgui-src -IE:\\App\\1\\out\\build\\x64-Debug\\_deps\\imgui-src\\backends -IE:\\App\\1\\out\\build\\x64-Debug\\_deps\\glfw-src\\include -IE:\\App\\1\\out\\build\\x64-Debug\\_deps\\json-src\\include /DWIN32 /D_WINDOWS /EHsc /Zi /Ob0 /Od /RTC1 -std:c++17 -MDd /FoCMakeFiles\\TaskFlow.dir\\src\\app.cpp.obj /FdCMakeFiles\\TaskFlow.dir\\ /FS -c E:\\App\\1\\src\\app.cpp",
+  "file": "E:\\App\\1\\src\\app.cpp",
+  "output": "CMakeFiles\\TaskFlow.dir\\src\\app.cpp.obj"
+},
+{
+  "directory": "E:/App/1/out/build/x64-Debug",
+  "command": "\"D:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.43.34808\\bin\\Hostx64\\x64\\cl.exe\"  /nologo /TP -IE:\\App\\1\\src -IE:\\App\\1\\out\\build\\x64-Debug\\_deps\\imgui-src -IE:\\App\\1\\out\\build\\x64-Debug\\_deps\\imgui-src\\backends -IE:\\App\\1\\out\\build\\x64-Debug\\_deps\\glfw-src\\include -IE:\\App\\1\\out\\build\\x64-Debug\\_deps\\json-src\\include /DWIN32 /D_WINDOWS /EHsc /Zi /Ob0 /Od /RTC1 -std:c++17 -MDd /FoCMakeFiles\\TaskFlow.dir\\src\\timer.cpp.obj /FdCMakeFiles\\TaskFlow.dir\\ /FS -c E:\\App\\1\\src\\timer.cpp",
+  "file": "E:\\App\\1\\src\\timer.cpp",
+  "output": "CMakeFiles\\TaskFlow.dir\\src\\timer.cpp.obj"
+},
+{
+  "directory": "E:/App/1/out/build/x64-Debug",
+  "command": "\"D:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.43.34808\\bin\\Hostx64\\x64\\cl.exe\"  /nologo /TP -IE:\\App\\1\\src -IE:\\App\\1\\out\\build\\x64-Debug\\_deps\\imgui-src -IE:\\App\\1\\out\\build\\x64-Debug\\_deps\\imgui-src\\backends -IE:\\App\\1\\out\\build\\x64-Debug\\_deps\\glfw-src\\include -IE:\\App\\1\\out\\build\\x64-Debug\\_deps\\json-src\\include /DWIN32 /D_WINDOWS /EHsc /Zi /Ob0 /Od /RTC1 -std:c++17 -MDd /FoCMakeFiles\\TaskFlow.dir\\src\\storage.cpp.obj /FdCMakeFiles\\TaskFlow.dir\\ /FS -c E:\\App\\1\\src\\storage.cpp",
+  "file": "E:\\App\\1\\src\\storage.cpp",
+  "output": "CMakeFiles\\TaskFlow.dir\\src\\storage.cpp.obj"
+},
+{
+  "directory": "E:/App/1/out/build/x64-Debug",
+  "command": "C:\\PROGRA~2\\WI3CF2~1\\10\\bin\\100226~1.0\\x64\\rc.exe -I E:\\App\\1\\src -I E:\\App\\1\\out\\build\\x64-Debug\\_deps\\imgui-src -I E:\\App\\1\\out\\build\\x64-Debug\\_deps\\imgui-src\\backends -I E:\\App\\1\\out\\build\\x64-Debug\\_deps\\glfw-src\\include -I E:\\App\\1\\out\\build\\x64-Debug\\_deps\\json-src\\include -DWIN32 -D_DEBUG /fo CMakeFiles\\TaskFlow.dir\\resources\\app.rc.res E:\\App\\1\\resources\\app.rc",
+  "file": "E:\\App\\1\\resources\\app.rc",
+  "output": "CMakeFiles\\TaskFlow.dir\\resources\\app.rc.res"
+},
+{
+  "directory": "E:/App/1/out/build/x64-Debug",
+  "command": "\"D:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.43.34808\\bin\\Hostx64\\x64\\cl.exe\"  /nologo -DUNICODE -D_CRT_SECURE_NO_WARNINGS -D_GLFW_WIN32 -D_UNICODE -IE:\\App\\1\\out\\build\\x64-Debug\\_deps\\glfw-src\\include -IE:\\App\\1\\out\\build\\x64-Debug\\_deps\\glfw-src\\src -IE:\\App\\1\\out\\build\\x64-Debug\\_deps\\glfw-build\\src /DWIN32 /D_WINDOWS /Zi /Ob0 /Od /RTC1 -MDd /W3 /Fo_deps\\glfw-build\\src\\CMakeFiles\\glfw.dir\\context.c.obj /Fd_deps\\glfw-build\\src\\CMakeFiles\\glfw.dir\\glfw.pdb /FS -c E:\\App\\1\\out\\build\\x64-Debug\\_deps\\glfw-src\\src\\context.c",
+  "file": "E:\\App\\1\\out\\build\\x64-Debug\\_deps\\glfw-src\\src\\context.c",
+  "output": "_deps\\glfw-build\\src\\CMakeFiles\\glfw.dir\\context.c.obj"
+},
+{
+  "directory": "E:/App/1/out/build/x64-Debug",
+  "command": "\"D:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.43.34808\\bin\\Hostx64\\x64\\cl.exe\"  /nologo -DUNICODE -D_CRT_SECURE_NO_WARNINGS -D_GLFW_WIN32 -D_UNICODE -IE:\\App\\1\\out\\build\\x64-Debug\\_deps\\glfw-src\\include -IE:\\App\\1\\out\\build\\x64-Debug\\_deps\\glfw-src\\src -IE:\\App\\1\\out\\build\\x64-Debug\\_deps\\glfw-build\\src /DWIN32 /D_WINDOWS /Zi /Ob0 /Od /RTC1 -MDd /W3 /Fo_deps\\glfw-build\\src\\CMakeFiles\\glfw.dir\\init.c.obj /Fd_deps\\glfw-build\\src\\CMakeFiles\\glfw.dir\\glfw.pdb /FS -c E:\\App\\1\\out\\build\\x64-Debug\\_deps\\glfw-src\\src\\init.c",
+  "file": "E:\\App\\1\\out\\build\\x64-Debug\\_deps\\glfw-src\\src\\init.c",
+  "output": "_deps\\glfw-build\\src\\CMakeFiles\\glfw.dir\\init.c.obj"
+},
+{
+  "directory": "E:/App/1/out/build/x64-Debug",
+  "command": "\"D:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.43.34808\\bin\\Hostx64\\x64\\cl.exe\"  /nologo -DUNICODE -D_CRT_SECURE_NO_WARNINGS -D_GLFW_WIN32 -D_UNICODE -IE:\\App\\1\\out\\build\\x64-Debug\\_deps\\glfw-src\\include -IE:\\App\\1\\out\\build\\x64-Debug\\_deps\\glfw-src\\src -IE:\\App\\1\\out\\build\\x64-Debug\\_deps\\glfw-build\\src /DWIN32 /D_WINDOWS /Zi /Ob0 /Od /RTC1 -MDd /W3 /Fo_deps\\glfw-build\\src\\CMakeFiles\\glfw.dir\\input.c.obj /Fd_deps\\glfw-build\\src\\CMakeFiles\\glfw.dir\\glfw.pdb /FS -c E:\\App\\1\\out\\build\\x64-Debug\\_deps\\glfw-src\\src\\input.c",
+  "file": "E:\\App\\1\\out\\build\\x64-Debug\\_deps\\glfw-src\\src\\input.c",
+  "output": "_deps\\glfw-build\\src\\CMakeFiles\\glfw.dir\\input.c.obj"
+},
+{
+  "directory": "E:/App/1/out/build/x64-Debug",
+  "command": "\"D:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.43.34808\\bin\\Hostx64\\x64\\cl.exe\"  /nologo -DUNICODE -D_CRT_SECURE_NO_WARNINGS -D_GLFW_WIN32 -D_UNICODE -IE:\\App\\1\\out\\build\\x64-Debug\\_deps\\glfw-src\\include -IE:\\App\\1\\out\\build\\x64-Debug\\_deps\\glfw-src\\src -IE:\\App\\1\\out\\build\\x64-Debug\\_deps\\glfw-build\\src /DWIN32 /D_WINDOWS /Zi /Ob0 /Od /RTC1 -MDd /W3 /Fo_deps\\glfw-build\\src\\CMakeFiles\\glfw.dir\\monitor.c.obj /Fd_deps\\glfw-build\\src\\CMakeFiles\\glfw.dir\\glfw.pdb /FS -c E:\\App\\1\\out\\build\\x64-Debug\\_deps\\glfw-src\\src\\monitor.c",
+  "file": "E:\\App\\1\\out\\build\\x64-Debug\\_deps\\glfw-src\\src\\monitor.c",
+  "output": "_deps\\glfw-build\\src\\CMakeFiles\\glfw.dir\\monitor.c.obj"
+},
+{
+  "directory": "E:/App/1/out/build/x64-Debug",
+  "command": "\"D:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.43.34808\\bin\\Hostx64\\x64\\cl.exe\"  /nologo -DUNICODE -D_CRT_SECURE_NO_WARNINGS -D_GLFW_WIN32 -D_UNICODE -IE:\\App\\1\\out\\build\\x64-Debug\\_deps\\glfw-src\\include -IE:\\App\\1\\out\\build\\x64-Debug\\_deps\\glfw-src\\src -IE:\\App\\1\\out\\build\\x64-Debug\\_deps\\glfw-build\\src /DWIN32 /D_WINDOWS /Zi /Ob0 /Od /RTC1 -MDd /W3 /Fo_deps\\glfw-build\\src\\CMakeFiles\\glfw.dir\\platform.c.obj /Fd_deps\\glfw-build\\src\\CMakeFiles\\glfw.dir\\glfw.pdb /FS -c E:\\App\\1\\out\\build\\x64-Debug\\_deps\\glfw-src\\src\\platform.c",
+  "file": "E:\\App\\1\\out\\build\\x64-Debug\\_deps\\glfw-src\\src\\platform.c",
+  "output": "_deps\\glfw-build\\src\\CMakeFiles\\glfw.dir\\platform.c.obj"
+},
+{
+  "directory": "E:/App/1/out/build/x64-Debug",
+  "command": "\"D:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.43.34808\\bin\\Hostx64\\x64\\cl.exe\"  /nologo -DUNICODE -D_CRT_SECURE_NO_WARNINGS -D_GLFW_WIN32 -D_UNICODE -IE:\\App\\1\\out\\build\\x64-Debug\\_deps\\glfw-src\\include -IE:\\App\\1\\out\\build\\x64-Debug\\_deps\\glfw-src\\src -IE:\\App\\1\\out\\build\\x64-Debug\\_deps\\glfw-build\\src /DWIN32 /D_WINDOWS /Zi /Ob0 /Od /RTC1 -MDd /W3 /Fo_deps\\glfw-build\\src\\CMakeFiles\\glfw.dir\\vulkan.c.obj /Fd_deps\\glfw-build\\src\\CMakeFiles\\glfw.dir\\glfw.pdb /FS -c E:\\App\\1\\out\\build\\x64-Debug\\_deps\\glfw-src\\src\\vulkan.c",
+  "file": "E:\\App\\1\\out\\build\\x64-Debug\\_deps\\glfw-src\\src\\vulkan.c",
+  "output": "_deps\\glfw-build\\src\\CMakeFiles\\glfw.dir\\vulkan.c.obj"
+},
+{
+  "directory": "E:/App/1/out/build/x64-Debug",
+  "command": "\"D:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.43.34808\\bin\\Hostx64\\x64\\cl.exe\"  /nologo -DUNICODE -D_CRT_SECURE_NO_WARNINGS -D_GLFW_WIN32 -D_UNICODE -IE:\\App\\1\\out\\build\\x64-Debug\\_deps\\glfw-src\\include -IE:\\App\\1\\out\\build\\x64-Debug\\_deps\\glfw-src\\src -IE:\\App\\1\\out\\build\\x64-Debug\\_deps\\glfw-build\\src /DWIN32 /D_WINDOWS /Zi /Ob0 /Od /RTC1 -MDd /W3 /Fo_deps\\glfw-build\\src\\CMakeFiles\\glfw.dir\\window.c.obj /Fd_deps\\glfw-build\\src\\CMakeFiles\\glfw.dir\\glfw.pdb /FS -c E:\\App\\1\\out\\build\\x64-Debug\\_deps\\glfw-src\\src\\window.c",
+  "file": "E:\\App\\1\\out\\build\\x64-Debug\\_deps\\glfw-src\\src\\window.c",
+  "output": "_deps\\glfw-build\\src\\CMakeFiles\\glfw.dir\\window.c.obj"
+},
+{
+  "directory": "E:/App/1/out/build/x64-Debug",
+  "command": "\"D:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.43.34808\\bin\\Hostx64\\x64\\cl.exe\"  /nologo -DUNICODE -D_CRT_SECURE_NO_WARNINGS -D_GLFW_WIN32 -D_UNICODE -IE:\\App\\1\\out\\build\\x64-Debug\\_deps\\glfw-src\\include -IE:\\App\\1\\out\\build\\x64-Debug\\_deps\\glfw-src\\src -IE:\\App\\1\\out\\build\\x64-Debug\\_deps\\glfw-build\\src /DWIN32 /D_WINDOWS /Zi /Ob0 /Od /RTC1 -MDd /W3 /Fo_deps\\glfw-build\\src\\CMakeFiles\\glfw.dir\\egl_context.c.obj /Fd_deps\\glfw-build\\src\\CMakeFiles\\glfw.dir\\glfw.pdb /FS -c E:\\App\\1\\out\\build\\x64-Debug\\_deps\\glfw-src\\src\\egl_context.c",
+  "file": "E:\\App\\1\\out\\build\\x64-Debug\\_deps\\glfw-src\\src\\egl_context.c",
+  "output": "_deps\\glfw-build\\src\\CMakeFiles\\glfw.dir\\egl_context.c.obj"
+},
+{
+  "directory": "E:/App/1/out/build/x64-Debug",
+  "command": "\"D:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.43.34808\\bin\\Hostx64\\x64\\cl.exe\"  /nologo -DUNICODE -D_CRT_SECURE_NO_WARNINGS -D_GLFW_WIN32 -D_UNICODE -IE:\\App\\1\\out\\build\\x64-Debug\\_deps\\glfw-src\\include -IE:\\App\\1\\out\\build\\x64-Debug\\_deps\\glfw-src\\src -IE:\\App\\1\\out\\build\\x64-Debug\\_deps\\glfw-build\\src /DWIN32 /D_WINDOWS /Zi /Ob0 /Od /RTC1 -MDd /W3 /Fo_deps\\glfw-build\\src\\CMakeFiles\\glfw.dir\\osmesa_context.c.obj /Fd_deps\\glfw-build\\src\\CMakeFiles\\glfw.dir\\glfw.pdb /FS -c E:\\App\\1\\out\\build\\x64-Debug\\_deps\\glfw-src\\src\\osmesa_context.c",
+  "file": "E:\\App\\1\\out\\build\\x64-Debug\\_deps\\glfw-src\\src\\osmesa_context.c",
+  "output": "_deps\\glfw-build\\src\\CMakeFiles\\glfw.dir\\osmesa_context.c.obj"
+},
+{
+  "directory": "E:/App/1/out/build/x64-Debug",
+  "command": "\"D:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.43.34808\\bin\\Hostx64\\x64\\cl.exe\"  /nologo -DUNICODE -D_CRT_SECURE_NO_WARNINGS -D_GLFW_WIN32 -D_UNICODE -IE:\\App\\1\\out\\build\\x64-Debug\\_deps\\glfw-src\\include -IE:\\App\\1\\out\\build\\x64-Debug\\_deps\\glfw-src\\src -IE:\\App\\1\\out\\build\\x64-Debug\\_deps\\glfw-build\\src /DWIN32 /D_WINDOWS /Zi /Ob0 /Od /RTC1 -MDd /W3 /Fo_deps\\glfw-build\\src\\CMakeFiles\\glfw.dir\\null_init.c.obj /Fd_deps\\glfw-build\\src\\CMakeFiles\\glfw.dir\\glfw.pdb /FS -c E:\\App\\1\\out\\build\\x64-Debug\\_deps\\glfw-src\\src\\null_init.c",
+  "file": "E:\\App\\1\\out\\build\\x64-Debug\\_deps\\glfw-src\\src\\null_init.c",
+  "output": "_deps\\glfw-build\\src\\CMakeFiles\\glfw.dir\\null_init.c.obj"
+},
+{
+  "directory": "E:/App/1/out/build/x64-Debug",
+  "command": "\"D:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.43.34808\\bin\\Hostx64\\x64\\cl.exe\"  /nologo -DUNICODE -D_CRT_SECURE_NO_WARNINGS -D_GLFW_WIN32 -D_UNICODE -IE:\\App\\1\\out\\build\\x64-Debug\\_deps\\glfw-src\\include -IE:\\App\\1\\out\\build\\x64-Debug\\_deps\\glfw-src\\src -IE:\\App\\1\\out\\build\\x64-Debug\\_deps\\glfw-build\\src /DWIN32 /D_WINDOWS /Zi /Ob0 /Od /RTC1 -MDd /W3 /Fo_deps\\glfw-build\\src\\CMakeFiles\\glfw.dir\\null_monitor.c.obj /Fd_deps\\glfw-build\\src\\CMakeFiles\\glfw.dir\\glfw.pdb /FS -c E:\\App\\1\\out\\build\\x64-Debug\\_deps\\glfw-src\\src\\null_monitor.c",
+  "file": "E:\\App\\1\\out\\build\\x64-Debug\\_deps\\glfw-src\\src\\null_monitor.c",
+  "output": "_deps\\glfw-build\\src\\CMakeFiles\\glfw.dir\\null_monitor.c.obj"
+},
+{
+  "directory": "E:/App/1/out/build/x64-Debug",
+  "command": "\"D:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.43.34808\\bin\\Hostx64\\x64\\cl.exe\"  /nologo -DUNICODE -D_CRT_SECURE_NO_WARNINGS -D_GLFW_WIN32 -D_UNICODE -IE:\\App\\1\\out\\build\\x64-Debug\\_deps\\glfw-src\\include -IE:\\App\\1\\out\\build\\x64-Debug\\_deps\\glfw-src\\src -IE:\\App\\1\\out\\build\\x64-Debug\\_deps\\glfw-build\\src /DWIN32 /D_WINDOWS /Zi /Ob0 /Od /RTC1 -MDd /W3 /Fo_deps\\glfw-build\\src\\CMakeFiles\\glfw.dir\\null_window.c.obj /Fd_deps\\glfw-build\\src\\CMakeFiles\\glfw.dir\\glfw.pdb /FS -c E:\\App\\1\\out\\build\\x64-Debug\\_deps\\glfw-src\\src\\null_window.c",
+  "file": "E:\\App\\1\\out\\build\\x64-Debug\\_deps\\glfw-src\\src\\null_window.c",
+  "output": "_deps\\glfw-build\\src\\CMakeFiles\\glfw.dir\\null_window.c.obj"
+},
+{
+  "directory": "E:/App/1/out/build/x64-Debug",
+  "command": "\"D:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.43.34808\\bin\\Hostx64\\x64\\cl.exe\"  /nologo -DUNICODE -D_CRT_SECURE_NO_WARNINGS -D_GLFW_WIN32 -D_UNICODE -IE:\\App\\1\\out\\build\\x64-Debug\\_deps\\glfw-src\\include -IE:\\App\\1\\out\\build\\x64-Debug\\_deps\\glfw-src\\src -IE:\\App\\1\\out\\build\\x64-Debug\\_deps\\glfw-build\\src /DWIN32 /D_WINDOWS /Zi /Ob0 /Od /RTC1 -MDd /W3 /Fo_deps\\glfw-build\\src\\CMakeFiles\\glfw.dir\\null_joystick.c.obj /Fd_deps\\glfw-build\\src\\CMakeFiles\\glfw.dir\\glfw.pdb /FS -c E:\\App\\1\\out\\build\\x64-Debug\\_deps\\glfw-src\\src\\null_joystick.c",
+  "file": "E:\\App\\1\\out\\build\\x64-Debug\\_deps\\glfw-src\\src\\null_joystick.c",
+  "output": "_deps\\glfw-build\\src\\CMakeFiles\\glfw.dir\\null_joystick.c.obj"
+},
+{
+  "directory": "E:/App/1/out/build/x64-Debug",
+  "command": "\"D:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.43.34808\\bin\\Hostx64\\x64\\cl.exe\"  /nologo -DUNICODE -D_CRT_SECURE_NO_WARNINGS -D_GLFW_WIN32 -D_UNICODE -IE:\\App\\1\\out\\build\\x64-Debug\\_deps\\glfw-src\\include -IE:\\App\\1\\out\\build\\x64-Debug\\_deps\\glfw-src\\src -IE:\\App\\1\\out\\build\\x64-Debug\\_deps\\glfw-build\\src /DWIN32 /D_WINDOWS /Zi /Ob0 /Od /RTC1 -MDd /W3 /Fo_deps\\glfw-build\\src\\CMakeFiles\\glfw.dir\\win32_module.c.obj /Fd_deps\\glfw-build\\src\\CMakeFiles\\glfw.dir\\glfw.pdb /FS -c E:\\App\\1\\out\\build\\x64-Debug\\_deps\\glfw-src\\src\\win32_module.c",
+  "file": "E:\\App\\1\\out\\build\\x64-Debug\\_deps\\glfw-src\\src\\win32_module.c",
+  "output": "_deps\\glfw-build\\src\\CMakeFiles\\glfw.dir\\win32_module.c.obj"
+},
+{
+  "directory": "E:/App/1/out/build/x64-Debug",
+  "command": "\"D:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.43.34808\\bin\\Hostx64\\x64\\cl.exe\"  /nologo -DUNICODE -D_CRT_SECURE_NO_WARNINGS -D_GLFW_WIN32 -D_UNICODE -IE:\\App\\1\\out\\build\\x64-Debug\\_deps\\glfw-src\\include -IE:\\App\\1\\out\\build\\x64-Debug\\_deps\\glfw-src\\src -IE:\\App\\1\\out\\build\\x64-Debug\\_deps\\glfw-build\\src /DWIN32 /D_WINDOWS /Zi /Ob0 /Od /RTC1 -MDd /W3 /Fo_deps\\glfw-build\\src\\CMakeFiles\\glfw.dir\\win32_time.c.obj /Fd_deps\\glfw-build\\src\\CMakeFiles\\glfw.dir\\glfw.pdb /FS -c E:\\App\\1\\out\\build\\x64-Debug\\_deps\\glfw-src\\src\\win32_time.c",
+  "file": "E:\\App\\1\\out\\build\\x64-Debug\\_deps\\glfw-src\\src\\win32_time.c",
+  "output": "_deps\\glfw-build\\src\\CMakeFiles\\glfw.dir\\win32_time.c.obj"
+},
+{
+  "directory": "E:/App/1/out/build/x64-Debug",
+  "command": "\"D:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.43.34808\\bin\\Hostx64\\x64\\cl.exe\"  /nologo -DUNICODE -D_CRT_SECURE_NO_WARNINGS -D_GLFW_WIN32 -D_UNICODE -IE:\\App\\1\\out\\build\\x64-Debug\\_deps\\glfw-src\\include -IE:\\App\\1\\out\\build\\x64-Debug\\_deps\\glfw-src\\src -IE:\\App\\1\\out\\build\\x64-Debug\\_deps\\glfw-build\\src /DWIN32 /D_WINDOWS /Zi /Ob0 /Od /RTC1 -MDd /W3 /Fo_deps\\glfw-build\\src\\CMakeFiles\\glfw.dir\\win32_thread.c.obj /Fd_deps\\glfw-build\\src\\CMakeFiles\\glfw.dir\\glfw.pdb /FS -c E:\\App\\1\\out\\build\\x64-Debug\\_deps\\glfw-src\\src\\win32_thread.c",
+  "file": "E:\\App\\1\\out\\build\\x64-Debug\\_deps\\glfw-src\\src\\win32_thread.c",
+  "output": "_deps\\glfw-build\\src\\CMakeFiles\\glfw.dir\\win32_thread.c.obj"
+},
+{
+  "directory": "E:/App/1/out/build/x64-Debug",
+  "command": "\"D:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.43.34808\\bin\\Hostx64\\x64\\cl.exe\"  /nologo -DUNICODE -D_CRT_SECURE_NO_WARNINGS -D_GLFW_WIN32 -D_UNICODE -IE:\\App\\1\\out\\build\\x64-Debug\\_deps\\glfw-src\\include -IE:\\App\\1\\out\\build\\x64-Debug\\_deps\\glfw-src\\src -IE:\\App\\1\\out\\build\\x64-Debug\\_deps\\glfw-build\\src /DWIN32 /D_WINDOWS /Zi /Ob0 /Od /RTC1 -MDd /W3 /Fo_deps\\glfw-build\\src\\CMakeFiles\\glfw.dir\\win32_init.c.obj /Fd_deps\\glfw-build\\src\\CMakeFiles\\glfw.dir\\glfw.pdb /FS -c E:\\App\\1\\out\\build\\x64-Debug\\_deps\\glfw-src\\src\\win32_init.c",
+  "file": "E:\\App\\1\\out\\build\\x64-Debug\\_deps\\glfw-src\\src\\win32_init.c",
+  "output": "_deps\\glfw-build\\src\\CMakeFiles\\glfw.dir\\win32_init.c.obj"
+},
+{
+  "directory": "E:/App/1/out/build/x64-Debug",
+  "command": "\"D:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.43.34808\\bin\\Hostx64\\x64\\cl.exe\"  /nologo -DUNICODE -D_CRT_SECURE_NO_WARNINGS -D_GLFW_WIN32 -D_UNICODE -IE:\\App\\1\\out\\build\\x64-Debug\\_deps\\glfw-src\\include -IE:\\App\\1\\out\\build\\x64-Debug\\_deps\\glfw-src\\src -IE:\\App\\1\\out\\build\\x64-Debug\\_deps\\glfw-build\\src /DWIN32 /D_WINDOWS /Zi /Ob0 /Od /RTC1 -MDd /W3 /Fo_deps\\glfw-build\\src\\CMakeFiles\\glfw.dir\\win32_joystick.c.obj /Fd_deps\\glfw-build\\src\\CMakeFiles\\glfw.dir\\glfw.pdb /FS -c E:\\App\\1\\out\\build\\x64-Debug\\_deps\\glfw-src\\src\\win32_joystick.c",
+  "file": "E:\\App\\1\\out\\build\\x64-Debug\\_deps\\glfw-src\\src\\win32_joystick.c",
+  "output": "_deps\\glfw-build\\src\\CMakeFiles\\glfw.dir\\win32_joystick.c.obj"
+},
+{
+  "directory": "E:/App/1/out/build/x64-Debug",
+  "command": "\"D:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.43.34808\\bin\\Hostx64\\x64\\cl.exe\"  /nologo -DUNICODE -D_CRT_SECURE_NO_WARNINGS -D_GLFW_WIN32 -D_UNICODE -IE:\\App\\1\\out\\build\\x64-Debug\\_deps\\glfw-src\\include -IE:\\App\\1\\out\\build\\x64-Debug\\_deps\\glfw-src\\src -IE:\\App\\1\\out\\build\\x64-Debug\\_deps\\glfw-build\\src /DWIN32 /D_WINDOWS /Zi /Ob0 /Od /RTC1 -MDd /W3 /Fo_deps\\glfw-build\\src\\CMakeFiles\\glfw.dir\\win32_monitor.c.obj /Fd_deps\\glfw-build\\src\\CMakeFiles\\glfw.dir\\glfw.pdb /FS -c E:\\App\\1\\out\\build\\x64-Debug\\_deps\\glfw-src\\src\\win32_monitor.c",
+  "file": "E:\\App\\1\\out\\build\\x64-Debug\\_deps\\glfw-src\\src\\win32_monitor.c",
+  "output": "_deps\\glfw-build\\src\\CMakeFiles\\glfw.dir\\win32_monitor.c.obj"
+},
+{
+  "directory": "E:/App/1/out/build/x64-Debug",
+  "command": "\"D:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.43.34808\\bin\\Hostx64\\x64\\cl.exe\"  /nologo -DUNICODE -D_CRT_SECURE_NO_WARNINGS -D_GLFW_WIN32 -D_UNICODE -IE:\\App\\1\\out\\build\\x64-Debug\\_deps\\glfw-src\\include -IE:\\App\\1\\out\\build\\x64-Debug\\_deps\\glfw-src\\src -IE:\\App\\1\\out\\build\\x64-Debug\\_deps\\glfw-build\\src /DWIN32 /D_WINDOWS /Zi /Ob0 /Od /RTC1 -MDd /W3 /Fo_deps\\glfw-build\\src\\CMakeFiles\\glfw.dir\\win32_window.c.obj /Fd_deps\\glfw-build\\src\\CMakeFiles\\glfw.dir\\glfw.pdb /FS -c E:\\App\\1\\out\\build\\x64-Debug\\_deps\\glfw-src\\src\\win32_window.c",
+  "file": "E:\\App\\1\\out\\build\\x64-Debug\\_deps\\glfw-src\\src\\win32_window.c",
+  "output": "_deps\\glfw-build\\src\\CMakeFiles\\glfw.dir\\win32_window.c.obj"
+},
+{
+  "directory": "E:/App/1/out/build/x64-Debug",
+  "command": "\"D:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.43.34808\\bin\\Hostx64\\x64\\cl.exe\"  /nologo -DUNICODE -D_CRT_SECURE_NO_WARNINGS -D_GLFW_WIN32 -D_UNICODE -IE:\\App\\1\\out\\build\\x64-Debug\\_deps\\glfw-src\\include -IE:\\App\\1\\out\\build\\x64-Debug\\_deps\\glfw-src\\src -IE:\\App\\1\\out\\build\\x64-Debug\\_deps\\glfw-build\\src /DWIN32 /D_WINDOWS /Zi /Ob0 /Od /RTC1 -MDd /W3 /Fo_deps\\glfw-build\\src\\CMakeFiles\\glfw.dir\\wgl_context.c.obj /Fd_deps\\glfw-build\\src\\CMakeFiles\\glfw.dir\\glfw.pdb /FS -c E:\\App\\1\\out\\build\\x64-Debug\\_deps\\glfw-src\\src\\wgl_context.c",
+  "file": "E:\\App\\1\\out\\build\\x64-Debug\\_deps\\glfw-src\\src\\wgl_context.c",
+  "output": "_deps\\glfw-build\\src\\CMakeFiles\\glfw.dir\\wgl_context.c.obj"
+}
+]

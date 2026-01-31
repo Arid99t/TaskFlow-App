@@ -1,0 +1,16 @@
+.vs/
+ipch/
+*.ipch
+[Bb]in/
+[Oo]bj/
+*.user
+*.suo
+*.pch
+*.pdb
+*.ilk
+*.log
+*.tlog
+*.db
+*.opendb
+.vscode/
+.DS_Store

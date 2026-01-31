@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(cmake --version:*)",
+      "Bash(where:*)",
+      "Bash(cmd /c \"cmake --version 2>nul || echo CMAKE_MISSING\")",
+      "Bash(powershell -Command:*)",
+      "Bash(powershell:*)"
+    ]
+  }
+}
